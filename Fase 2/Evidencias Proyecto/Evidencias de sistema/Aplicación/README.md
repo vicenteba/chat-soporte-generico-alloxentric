@@ -21,3 +21,4 @@ Capturas de la plataforma de soporte con IA (React + FastAPI) funcionando en loc
 | 17–19 | Vista según rol: admin de empresa, encargado de tickets, encargado del agente |
 | 20 | Chat público de una empresa |
 | 21–27 | Flujos: widget embebible, respuesta con RAG y fuente, derivación, ticket escalado, widget en un sitio, encuesta de cierre |
+| 28 | Pruebas automatizadas del backend (pytest): 382 de 382 aprobadas |
